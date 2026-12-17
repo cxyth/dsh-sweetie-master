@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "傻瓜大师",
+    "description": "Open it from the sidebar footer and select Screenshot to freeze the current screen immediately, then drag over the question; arrow keys can move the selection, Shift+arrows resize it, and Enter confirms. Windows OCR reads it locally and the built-in SweetieMaster question-bank vector index suggests an answer. You can correct the OCR text and rematch, import a question image, or select End to leave the workflow. Images and recognized text stay on this machine and are never sent to a model or network service."
+  }
+}

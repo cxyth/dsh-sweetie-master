@@ -1,0 +1,3 @@
+- insert:
+    - id: wisdom-quiz
+      name: '@local/dsh-wisdom-quiz'
